@@ -1,5 +1,5 @@
 :root {
-  --violet: #e8e7ec; --indigo: #070e66; --paper: #f7f7fc; --ink: #1c1b3a; --muted: #5d5c7d;
+  --violet: #e8e7ec; --indigo: #010429; --paper: #f7f7fc; --ink: #1c1b3a; --muted: #5d5c7d;
   --line: #dcdbec; --orange: #ef8201;
   --ok: #14683a; --ok-bg: #dff3e6; --warn: #7a4a00; --warn-bg: #fdecc8; --bad: #a3231b; --bad-bg: #fbdedb;
   font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
@@ -31,7 +31,7 @@ p { margin: 0; }
 .icon-btn:hover { background: #eee; }
 .body { flex: 1; min-height: 0; display: flex; gap: 16px; padding: 16px; }
 .content { flex: 1; min-width: 0; overflow: auto; background: var(--paper); border-radius: 10px; padding: 24px 28px; }
-.menu { width: 260px; flex: none; align-self: flex-start; background: var(--indigo); border-radius: 10px;
+.menu { width: 260px; height:100%;flex: none; align-self: flex-start; background: var(--indigo); border-radius: 10px;
   padding: 14px 0; display: flex; flex-direction: column; }
 .menu a { color: #d9dcff; text-decoration: none; padding: 12px 20px; border-left: 4px solid transparent; }
 .menu a:hover { background: rgba(255, 255, 255, .08); }

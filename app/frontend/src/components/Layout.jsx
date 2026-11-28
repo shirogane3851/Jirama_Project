@@ -24,7 +24,6 @@ export default function Layout({ items, current, children }) {
         </div>
       </header>
       <div className="body">
-        <section className="content">{children}</section>
         <nav className="menu" aria-label="Navigation principale">
           {items.map((p) => (
             <a key={p.key} href={`#${p.key}`} aria-current={p.key === current ? "page" : undefined}>
@@ -32,6 +31,7 @@ export default function Layout({ items, current, children }) {
             </a>
           ))}
         </nav>
+        <section className="content">{children}</section>
       </div>
     </div>
   );
